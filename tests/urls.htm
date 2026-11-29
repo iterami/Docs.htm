@@ -29,11 +29,9 @@ function update(){
     keys.sort();
     let properties = '';
     for(const property of keys){
-        if(typeof location[property] === 'function'){
-            continue;
-        }
-
-        properties += '<tr><td>' + property + '<td>' + JSON.stringify(location[property]);
+        properties += '<tr><td>' + property + (typeof location[property] === 'function'
+          ? '()<td>' + JSON.stringify(location[property]())
+          : '<td>' + JSON.stringify(location[property]));
     }
     document.getElementById('properties').innerHTML = properties;
 
@@ -50,8 +48,6 @@ function update(){
     document.getElementById('parameters').innerHTML = parameters;
 }
 
-globalThis.addEventListener('load', function(){
-    document.getElementById('url').value = globalThis.location.href + '?parameter=value#hash';
-    update();
-}, {'once': true});
+document.getElementById('url').value = globalThis.location.href + '?first_parameter=first_value&second-parameter=second-value#hash';
+update();
 </script>
