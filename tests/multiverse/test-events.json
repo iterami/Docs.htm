@@ -26,9 +26,9 @@
         },
         {
           "id": "cuboid",
-          "attach_x": -40,
+          "attach_x": -35,
           "attach_y": -9.99,
-          "attach_z": -40,
+          "attach_z": -35,
           "event_range": [-10, 0, -10, 10, 1e5, 10],
           "event_todo": [
             {
