@@ -8,6 +8,7 @@
 <a href=../../../index.htm>iterami</a>/<a href=../../index.htm>Docs.htm</a>/<a href=../htm.htm>common HTM Repos</a>/<a href=core.htm>core.js</a>/core_tab_create(args)
 <ul>
   <li>Creates an HTML tab div and button for selecting the tab.
+  <li>If the tab group doesn't exist yet, it is created within the element with ID equal to the <code>"parent"</code> arg.
 </ul>
 <table>
   <tr class=header>
@@ -30,6 +31,10 @@
     <td>label
     <td>
     <td>string
+  <tr>
+    <td>parent
+    <td>'core_menu'
+    <td>string ID
   <tr>
     <td>todo
     <td>

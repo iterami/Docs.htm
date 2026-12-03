@@ -40,6 +40,19 @@ function repo_init(){
           'group': 'test',
           'label': 'Tab "test_0"',
         },
+        'ui': {
+          'content': 'UI Tab ID is "ui"',
+          'group': 'ui',
+          'label': 'Tab "ui"',
+          'parent': 'repo_ui',
+        },
+        'ui_0': {
+          'content': 'UI Tab ID is "ui_0", default',
+          'default': true,
+          'group': 'ui',
+          'label': 'Tab "ui_0"',
+          'parent': 'repo_ui',
+        },
       },
       'title': 'Docs.htm',
     });
